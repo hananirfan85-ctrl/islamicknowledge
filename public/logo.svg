@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#0f2621" />
+      <stop offset="60%" stop-color="#061210" />
+      <stop offset="100%" stop-color="#020807" />
+    </radialGradient>
+    <linearGradient id="goldArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf498" />
+      <stop offset="25%" stop-color="#eec355" />
+      <stop offset="50%" stop-color="#b68322" />
+      <stop offset="75%" stop-color="#f3d76e" />
+      <stop offset="100%" stop-color="#9a6e14" />
+    </linearGradient>
+    <linearGradient id="goldLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6af" />
+      <stop offset="50%" stop-color="#dfaa35" />
+      <stop offset="100%" stop-color="#8a5c0b" />
+    </linearGradient>
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background rounded canvas -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGlow)" />
+  <rect width="504" height="504" x="4" y="4" rx="92" stroke="url(#goldArch)" stroke-width="2" opacity="0.4" />
+
+  <!-- Outer Mihrab / Arch Outline -->
+  <path d="M 256 50 C 310 110 370 170 370 260 C 370 300 350 320 350 320 L 162 320 C 162 320 142 300 142 260 C 142 170 202 110 256 50 Z" 
+        stroke="url(#goldArch)" stroke-width="8" fill="none" stroke-linejoin="round" filter="url(#goldGlow)" />
+  
+  <path d="M 256 68 C 298 120 352 176 352 256 C 352 290 338 306 338 306 L 174 306 C 174 306 160 290 160 256 C 160 176 214 120 256 68 Z" 
+        stroke="url(#goldArch)" stroke-width="2" fill="none" opacity="0.6" />
+
+  <!-- Top Finial / Spire -->
+  <path d="M 256 34 L 256 54 M 251 44 L 261 44" stroke="url(#goldLight)" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Crescent & Star -->
+  <path d="M 256 120 A 18 18 0 1 1 250 154 A 14 14 0 1 0 256 120 Z" fill="url(#goldLight)" />
+  <polygon points="264,134 266,139 271,139 267,142 269,147 264,144 260,147 261,142 258,139 263,139" fill="url(#goldLight)" />
+
+  <!-- Left Minaret -->
+  <rect x="188" y="170" width="16" height="60" fill="url(#goldLight)" rx="1" />
+  <polygon points="196,150 186,170 206,170" fill="url(#goldLight)" />
+  <circle cx="196" cy="148" r="2" fill="url(#goldLight)" />
+  <rect x="184" y="195" width="24" height="4" fill="url(#goldArch)" rx="1" />
+
+  <!-- Right Minaret -->
+  <rect x="308" y="170" width="16" height="60" fill="url(#goldLight)" rx="1" />
+  <polygon points="316,150 306,170 326,170" fill="url(#goldLight)" />
+  <circle cx="316" cy="148" r="2" fill="url(#goldLight)" />
+  <rect x="304" y="195" width="24" height="4" fill="url(#goldArch)" rx="1" />
+
+  <!-- Central Mosque Dome -->
+  <path d="M 224 230 C 224 175 288 175 288 230 Z" fill="url(#goldLight)" />
+  <path d="M 256 168 L 256 178" stroke="url(#goldLight)" stroke-width="3" stroke-linecap="round" />
+  <circle cx="256" cy="166" r="2" fill="url(#goldLight)" />
+  <!-- Dome Arch Doorway -->
+  <path d="M 246 230 C 246 215 266 215 266 230 Z" fill="#040d0b" />
+
+  <!-- Open Holy Quran Book on Rehl Stand -->
+  <!-- Left Page -->
+  <path d="M 256 280 C 215 260 160 262 135 272 C 130 274 126 279 128 285 L 140 328 C 165 316 220 314 256 332 Z" 
+        fill="url(#goldLight)" stroke="url(#goldArch)" stroke-width="2" />
+  <!-- Left Page Lines -->
+  <path d="M 152 284 C 185 277 225 278 248 290" stroke="#5a3d06" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  <path d="M 150 296 C 185 289 225 290 248 302" stroke="#5a3d06" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  <path d="M 148 308 C 185 301 225 302 248 314" stroke="#5a3d06" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Right Page -->
+  <path d="M 256 280 C 297 260 352 262 377 272 C 382 274 386 279 384 285 L 372 328 C 347 316 292 314 256 332 Z" 
+        fill="url(#goldLight)" stroke="url(#goldArch)" stroke-width="2" />
+  <!-- Right Page Lines -->
+  <path d="M 360 284 C 327 277 287 278 264 290" stroke="#5a3d06" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  <path d="M 362 296 C 327 289 287 290 264 302" stroke="#5a3d06" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  <path d="M 364 308 C 327 301 287 302 264 314" stroke="#5a3d06" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Book Spine Center Fold -->
+  <polygon points="253,280 259,280 259,335 253,335" fill="#4d3202" />
+
+  <!-- Book Stand Legs / Base -->
+  <polygon points="230,332 256,346 282,332 256,326" fill="url(#goldArch)" />
+  <polygon points="256,346 210,364 225,368 256,352" fill="url(#goldLight)" />
+  <polygon points="256,346 302,364 287,368 256,352" fill="url(#goldLight)" />
+
+  <!-- Typography: ISLAMIC -->
+  <text x="256" y="415" 
+        text-anchor="middle" 
+        font-family="'Cinzel', 'Cinzel Decorative', 'Times New Roman', serif" 
+        font-size="44" 
+        font-weight="700" 
+        letter-spacing="9" 
+        fill="url(#goldLight)">
+    ISLAMIC
+  </text>
+
+  <!-- Subtitle Bar & Text: KNOWLEDGE -->
+  <line x1="90" y1="440" x2="165" y2="440" stroke="url(#goldArch)" stroke-width="2" stroke-linecap="round" />
+  <text x="256" y="446" 
+        text-anchor="middle" 
+        font-family="'Cinzel', 'Times New Roman', serif" 
+        font-size="20" 
+        font-weight="600" 
+        letter-spacing="10" 
+        fill="url(#goldLight)">
+    KNOWLEDGE
+  </text>
+  <line x1="347" y1="440" x2="422" y2="440" stroke="url(#goldArch)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Bottom Islamic Arabesque Flourish -->
+  <path d="M 256 476 C 248 466 230 466 220 472 C 235 474 246 480 256 492 C 266 480 277 474 292 472 C 282 466 264 466 256 476 Z" 
+        fill="url(#goldLight)" />
+  <circle cx="256" cy="496" r="3" fill="url(#goldLight)" />
+  <circle cx="214" cy="472" r="2" fill="url(#goldLight)" />
+  <circle cx="298" cy="472" r="2" fill="url(#goldLight)" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Islamic Knowledge",
+  "description": "An elegant, comprehensive Islamic Knowledge portal featuring full Quran Surah recitation with multiple famous Qaris, audio downloads, Ayat-e-Noor & Fazail, authentic Duain, interactive Tasbih counter, and accessibility features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

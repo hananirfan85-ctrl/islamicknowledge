@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arabic: 'Amiri Quran', 'Amiri', 'Scheherazade New', serif;
+    --font-urdu: 'Noto Nastaliq Urdu', 'Amiri', serif;
+    --font-cinzel: 'Cinzel', serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #060b09;
+    color: #f1f5f3;
+    overflow-x: hidden;
+  }
+
+  /* Custom typography classes */
+  .font-arabic {
+    font-family: var(--font-arabic);
+    font-feature-settings: "cv01", "cv02";
+  }
+
+  .font-urdu {
+    font-family: var(--font-urdu);
+    line-height: 2.2;
+  }
+
+  .font-cinzel {
+    font-family: var(--font-cinzel);
+  }
+}
+
+/* Islamic Geometric Border Accents & Refined Gradients */
+.islamic-card {
+  background: linear-gradient(145deg, rgba(13, 27, 22, 0.85) 0%, rgba(8, 16, 13, 0.95) 100%);
+  border: 1px solid rgba(16, 185, 129, 0.18);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+}
+
+.islamic-card:hover {
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f8f0d5 0%, #e6c670 50%, #c49a37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.emerald-gold-border {
+  border-image: linear-gradient(to right, rgba(16, 185, 129, 0.3), rgba(212, 175, 55, 0.5), rgba(16, 185, 129, 0.3)) 1;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060b09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #142a22;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1e3f33;
+}
